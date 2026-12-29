@@ -1,0 +1,21 @@
+# 本地工作稿与原始资料
+/private/
+/drafts/
+/output/
+/tmp/
+*.doc
+*.docx
+*.wps
+*.pdf
+*.epub
+*.zip
+*.xlsx
+*.pptx
+~$*
+.env
+.env.*
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
