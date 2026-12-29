@@ -1,0 +1,4 @@
+interface:
+  display_name: "公文全程写作助手"
+  short_description: "从散件取材、选文种和拟提纲，到起草、逐段改稿、核稿与 Word 排版"
+  default_prompt: "请用 $gongwen-write 按照收文对象、材料依据和交付要求处理这份公文，单列还需核实的事项。"
